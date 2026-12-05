@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sunrise Cafe serves fresh coffee, tasty bites and a warm place to connect in Bengaluru.">
+  <title>Sunrise Cafe | Fresh Coffee, Happy Moments</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Sunrise Cafe home"><span class="brand-mark">☀</span> Sunrise<span>Cafe</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Our Menu</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-content container">
+        <p class="eyebrow">A LITTLE SUNSHINE IN EVERY CUP</p>
+        <h1>Good coffee.<br><em>Good days.</em></h1>
+        <p class="hero-copy">Your friendly neighbourhood cafe for fresh brews, delicious bites and moments worth slowing down for.</p>
+        <a class="button button-primary" href="#menu">Explore our menu</a>
+      </div>
+    </section>
+
+    <section class="intro section container" id="about">
+      <div>
+        <p class="eyebrow">WELCOME TO SUNRISE</p>
+        <h2>Your happy place,<br><em>right around the corner.</em></h2>
+      </div>
+      <p class="intro-copy">At Sunrise Cafe, we believe the best moments begin with a great cup of coffee. Drop in for a quick pick-me-up, catch up with friends, or find a cosy corner for your next big idea.</p>
+    </section>
+
+    <section class="menu-section section" id="menu">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">MADE FRESH, SERVED WITH LOVE</p>
+          <h2>Something for <em>everyone</em></h2>
+          <p>Simple favourites and little treats to brighten your day.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">☕</div>
+            <h3>Freshly Brewed</h3>
+            <p>Enjoy smooth cappuccinos, bold espressos and refreshing iced coffees made just the way you like.</p>
+            <span class="card-note">Coffee from ₹90</span>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🥐</div>
+            <h3>Fresh Bakes</h3>
+            <p>Pair your drink with buttery croissants, soft muffins and freshly prepared bakery favourites.</p>
+            <span class="card-note">Bakes from ₹70</span>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🥪</div>
+            <h3>Feel-good Bites</h3>
+            <p>Choose from tasty sandwiches, light snacks and filling bites for any time of the day.</p>
+            <span class="card-note">Bites from ₹120</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit section container">
+      <div class="visit-panel">
+        <p class="eyebrow">TAKE A BREAK</p>
+        <h2>Make today a<br><em>little brighter.</em></h2>
+        <p>Bring a friend, bring a book, or just bring yourself. There is always a seat waiting for you.</p>
+        <a class="button button-light" href="#contact">Plan your visit</a>
+      </div>
+      <div class="visit-art" role="img" aria-label="Illustration of a cup of coffee beside a small plant">
+        <div class="sun"></div><div class="cup">☕</div><div class="plant">🌿</div>
+      </div>
+    </section>
+
+    <section class="contact-section section" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">SAY HELLO</p>
+          <h2>We'd love to<br><em>hear from you.</em></h2>
+          <p class="contact-copy">Have a question, want to plan a small get-together, or simply want to say hello? Send us a message.</p>
+          <div class="contact-details">
+            <p><strong>Location</strong><br>Basavanagudi, Bengaluru, Karnataka</p>
+            <p><strong>Opening hours</strong><br>Every day · 8:00 AM – 9:00 PM</p>
+            <p><strong>Email</strong><br>hello@sunrisecafe.example</p>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" placeholder="Enter your name" required>
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+          <label for="message">Your message</label>
+          <textarea id="message" name="message" rows="4" placeholder="How can we help?" required></textarea>
+          <button class="button button-primary" type="submit">Send message <span aria-hidden="true">→</span></button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a class="brand footer-brand" href="#home">☀ Sunrise<span>Cafe</span></a>
+      <p>Made with care in Bengaluru · © <span id="year"></span> Sunrise Cafe</p>
+      <p class="credit">Made by me while learning “Full-Stack Web Developer: Zero to Job-Ready” with TTA Africa · ttaafrica.com</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
